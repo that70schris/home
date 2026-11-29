@@ -34,35 +34,6 @@ export class _Cluster {
     this.nginx
     this.gateway
     this.routes
-    // this.metrics
-  }
-
-  @once
-  get metrics() {
-    return new Chart('metrics', {
-      chart: 'metrics-server',
-      repositoryOpts: {
-        repo: 'https://kubernetes-sigs.github.io/metrics-server/',
-      },
-      values: {
-        nameOverride: 'metrics',
-        args: [
-          '--kubelet-insecure-tls',
-          '--kubelet-preferred-address-types=InternalIP,ExternalIP,Hostname',
-          '--metric-resolution=15s',
-        ],
-        tolerations: [
-          {
-            key: 'node-role.kubernetes.io/control-plane',
-            operator: 'Exists',
-            effect: 'NoSchedule',
-          },
-        ],
-        serviceMonitor: {
-          enabled: false,
-        },
-      },
-    })
   }
 
   @once
