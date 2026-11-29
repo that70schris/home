@@ -5,9 +5,10 @@ hs.eventtap.addWatcher([
   hs.eventtap.eventTypes.flagsChanged,
   hs.eventtap.eventTypes.keyDown,
   hs.eventtap.eventTypes.keyUp,
-], (e) => {
+], (event) => {
   console.log(
-    e.characters,
-    e.flags,
+    event.typeName,
+    event.characters,
+    event.flags,
   )
 }).start()

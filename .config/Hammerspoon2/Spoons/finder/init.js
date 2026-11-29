@@ -1,6 +1,6 @@
 hs.windowfilter.create(['Finder']).on([
   'windowCreated',
-], (window, app) => {
+], (window) => {
   window.moveAndResize(new HSRect(
     window.position.x,
     window.position.y,
