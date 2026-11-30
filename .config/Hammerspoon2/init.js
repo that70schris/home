@@ -7,7 +7,7 @@ hs.eventtap.addWatcher([
   hs.eventtap.eventTypes.keyUp,
 ], (event) => {
   console.log(
-    // event.name,
+    event.name,
     event.characters,
     event.flags,
   )
