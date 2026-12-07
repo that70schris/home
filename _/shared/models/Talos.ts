@@ -8,8 +8,8 @@ import { Twingate } from '../models/twingate'
 import { _TwingateResource } from '../models/twingate/resource'
 
 export class Talos {
-  kubeVersion = 'v1.36.1'
-  talosVersion = 'v1.13.3'
+  kubeVersion = 'v1.37.1'
+  talosVersion = 'v1.14.5'
 
   constructor(
     public name: string,
@@ -21,7 +21,8 @@ export class Talos {
         const path = './.talos/config'
         const _config = yaml.parse(readFileSync(path, 'utf8'))
         _config.contexts.berry = merge(
-          _config.contexts.berry, {
+          _config.contexts.berry,
+          {
             ca: config.caCertificate,
             crt: config.clientCertificate,
             key: config.clientKey,
@@ -35,7 +36,7 @@ export class Talos {
           path,
           yaml.stringify(_config),
         )
-      } catch(err) {
+      } catch (err) {
         console.log(err)
       }
     })
@@ -115,7 +116,8 @@ export class Talos {
             cluster: {
               allowSchedulingOnControlPlanes: true,
             },
-          }, {
+          },
+          {
             apiVersion: 'v1alpha1',
             kind: 'UserVolumeConfig',
             name: 'local',
@@ -153,4 +155,5 @@ export class Talos {
       ],
     })
   }
+
 }
