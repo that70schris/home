@@ -42,8 +42,8 @@ importers:
         specifier: latest
         version: 0.3.1(typescript@6.0.3)
       '@twingate/pulumi-twingate':
-        specifier: 5.2.0
-        version: 5.2.0(typescript@6.0.3)
+        specifier: latest
+        version: 5.3.0(typescript@6.0.3)
       esbuild:
         specifier: latest
         version: 0.28.2
@@ -432,8 +432,8 @@ packages:
   '@pulumiverse/unifi@0.3.1':
     resolution: {integrity: sha512-ZlpwAXGoXI+v4eokYD7hq+b8rZJLpXYyAVv3+M0haONNTQv1+XiB8j7aBkLsThd0eWTrz+Wn8UFppEWWRaUSfg==}
 
-  '@twingate/pulumi-twingate@5.2.0':
-    resolution: {integrity: sha512-oLaUIbuMEF/t2CRowCd4xBWj6a46G+81ircJPWHSE5FN/Y5+DgQ93ylmPcHzfNTk0Y3I07wmCKGmywd+QLjKSw==}
+  '@twingate/pulumi-twingate@5.3.0':
+    resolution: {integrity: sha512-TB4gzFfKekfIfxhipr/f9OJ73iRPSekM2qm0XJXL8ZNNYbA5PMg9Sj+U7MJAfpv0g/3VWu7ONFfyFSeJJ87EQQ==}
 
   '@types/body-parser@2.2.0':
     resolution: {integrity: sha512-2xqOfKcCjEVvPzOqRa3Db4+CzY45+urO0ib+EvtV5G8z2SRhjVsEI8C6fXZjd0gLEszk27Z3UTpSgTI5Nh5QTg==}
@@ -556,8 +556,8 @@ packages:
     resolution: {integrity: sha512-ts6Wi+2j3jQjqi70w5AlN8DFnkSwC+MqmxEzdEALB2qXZYV3X/b1CTfgPLGJNMeAWxdPfU8FO1ms3NUfaHCPYg==}
     engines: {node: '>=10'}
 
-  glob@14.0.7:
-    resolution: {integrity: sha512-ob8P0VbyEjcLG2ycNYmzYhZj65kkcN5b7tt5moGhTq3rkXtuU8MB+i0GIzPtLnSHVF2DkK4M+nQRojDvsOGVJw==}
+  glob@14.0.8:
+    resolution: {integrity: sha512-w68coPgTFGTQL94gtdcEn5pStLRCySYfa4ixIAjvGPBt5mAsLGc4idY61sWUiy8SO3EfZ10UPzAgcnSikzYh7g==}
     engines: {node: 18 || 20 || >=22}
 
   globals@17.15.0:
@@ -1075,7 +1075,7 @@ snapshots:
   '@pulumi/kubernetes@4.35.1(typescript@6.0.3)':
     dependencies:
       '@pulumi/pulumi': 3.279.0(typescript@6.0.3)
-      glob: 14.0.7
+      glob: 14.0.8
       shell-quote: 1.12.0
     transitivePeerDependencies:
       - supports-color
@@ -1145,7 +1145,7 @@ snapshots:
       - ts-node
       - typescript
 
-  '@twingate/pulumi-twingate@5.2.0(typescript@6.0.3)':
+  '@twingate/pulumi-twingate@5.3.0(typescript@6.0.3)':
     dependencies:
       '@pulumi/pulumi': 3.279.0(typescript@6.0.3)
     transitivePeerDependencies:
@@ -1300,7 +1300,7 @@ snapshots:
 
   get-stream@6.0.1: {}
 
-  glob@14.0.7:
+  glob@14.0.8:
     dependencies:
       minimatch: 11.0.10
       minipass: 7.1.3

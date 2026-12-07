@@ -11,7 +11,7 @@
     "@pulumi/tailscale": "latest",
     "@pulumiverse/talos": "latest",
     "@pulumiverse/unifi": "latest",
-    "@twingate/pulumi-twingate": "5.2.0",
+    "@twingate/pulumi-twingate": "latest",
     "esbuild": "latest",
     "fs": "latest",
     "globals": "latest",
