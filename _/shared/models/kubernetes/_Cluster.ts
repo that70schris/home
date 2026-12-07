@@ -87,6 +87,38 @@ export class _Cluster {
   }
 
   @once
+  get letsencrypt() {
+    return new _CustomResource('letsencrypt', {
+      apiVersion: 'cert-manager.io/v1',
+      kind: 'ClusterIssuer',
+      spec: {
+        acme: {
+          server: 'https://acme-v02.api.letsencrypt.org/directory',
+          email: new Config().require('email'),
+          privateKeySecretRef: {
+            name: 'letsencrypt',
+          },
+          solvers: [{
+            dns01: {
+              cloudflare: {
+                apiTokenSecretRef: {
+                  name: this.cloudflare.metadata.name,
+                  key: 'token',
+                },
+              },
+            },
+          }],
+        },
+      },
+    }, {
+      deleteBeforeReplace: true,
+      dependsOn: [
+        this.manager,
+      ],
+    })
+  }
+
+  @once
   get certificate() {
     return new _CustomResource('root', {
       apiVersion: 'cert-manager.io/v1',
@@ -122,38 +154,6 @@ export class _Cluster {
           secretName: this.certificate.metadata.name,
         },
       },
-    })
-  }
-
-  @once
-  get letsencrypt() {
-    return new _CustomResource('letsencrypt', {
-      apiVersion: 'cert-manager.io/v1',
-      kind: 'ClusterIssuer',
-      spec: {
-        acme: {
-          server: 'https://acme-v02.api.letsencrypt.org/directory',
-          email: new Config().require('email'),
-          privateKeySecretRef: {
-            name: 'letsencrypt',
-          },
-          solvers: [{
-            dns01: {
-              cloudflare: {
-                apiTokenSecretRef: {
-                  name: this.cloudflare.metadata.name,
-                  key: 'token',
-                },
-              },
-            },
-          }],
-        },
-      },
-    }, {
-      deleteBeforeReplace: true,
-      dependsOn: [
-        this.manager,
-      ],
     })
   }
 
