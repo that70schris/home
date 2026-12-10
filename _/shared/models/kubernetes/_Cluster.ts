@@ -165,7 +165,9 @@ export class _Cluster {
         repo: 'https://metallb.github.io/metallb',
       },
       values: {
-
+        frrk8s: {
+          enabled: false,
+        },
       },
     }, {
       dependsOn: [

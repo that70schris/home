@@ -144,6 +144,7 @@ export class _Kube {
       metadata: this.metadata,
       spec: {
         replicas: this.spec.replicas,
+        revisionHistoryLimit: 2,
         strategy: this.strategy,
         selector: {
           matchLabels: {
