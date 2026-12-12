@@ -56,8 +56,6 @@ brew "tailscale"
 brew "talosctl"
 # Friendly and fast tool for sending HTTP requests
 brew "xh"
-# JavaScript package manager
-brew "yarn"
 # Process YAML, JSON, XML, CSV and properties documents from the CLI
 brew "yq"
 # UNIX shell (command interpreter)
