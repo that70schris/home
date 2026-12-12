@@ -31,3 +31,11 @@ fi
 
 # Added by cua-driver-rs installer — see https://github.com/trycua/cua
 export PATH="/Users/chris/.local/bin:$PATH"
+
+# pnpm
+export PNPM_HOME='/Users/chris/.pnpm'
+case ":$PATH:" in
+  ":$PNPM_HOME/bin:"*) ;;
+  *) export PATH="$PNPM_HOME/bin:$PATH" ;;
+esac
+# pnpm end

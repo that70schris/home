@@ -2,12 +2,8 @@ tap "alecharmon/tap"
 tap "hammerspoon/tap"
 tap "hashicorp/tap"
 tap "nubjs/tap"
-# Official Amazon AWS command-line interface
-brew "awscli"
 # Pack, ship and run any application as a lightweight container
 brew "docker"
-# Simple command-line tool for creating clusters on Amazon EKS
-brew "eksctl"
 # Open-source, cross-platform JavaScript runtime environment
 brew "node"
 # Firebase command-line tools
@@ -32,12 +28,8 @@ brew "k9s"
 brew "kubecolor"
 # Kubernetes command-line interface
 brew "kubernetes-cli"
-# Kubernetes controller and tool for one-way encrypted Secrets
-brew "kubeseal"
 # Mac App Store command-line interface
 brew "mas"
-# Run a Kubernetes cluster locally
-brew "minikube"
 # AI coding agent, built for the terminal
 brew "opencode"
 # Package compiler and linker metadata toolkit
@@ -74,8 +66,6 @@ brew "zsh"
 brew "hashicorp/tap/terraform", trusted: true
 # Fast TypeScript runtime and package manager that augments Node
 brew "nubjs/tap/nub", trusted: true
-# Password manager that keeps all passwords secure behind one password
-cask "1password"
 # Menu bar icon organiser
 cask "bartender"
 # Use your phone as a high-quality webcam with image tuning controls
@@ -136,8 +126,6 @@ cask "orbstack"
 cask "plex"
 # App wrapper for Postgres
 cask "postgres-app"
-# Collaboration platform for API development
-cask "postman"
 # HTTP debugging proxy
 cask "proxyman"
 # Companion app for Flipper Zero devices

@@ -9,11 +9,11 @@
 	<key>CFBundleIconFile</key>
 	<string>app.icns</string>
 	<key>CFBundleIdentifier</key>
-	<string>com.google.Chrome.app.gebejlfcapfmdmpganmfklamphjmlkgi</string>
+	<string>com.google.Chrome.app.mjoklplbddabcmpepnokjaffbmgbkkgg</string>
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>Tailscale</string>
+	<string>GitHub</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
@@ -21,21 +21,21 @@
 	<key>CFBundleSignature</key>
 	<string>????</string>
 	<key>CFBundleVersion</key>
-	<string>8103.79</string>
+	<string>8154.59</string>
 	<key>CrAppModeIsAdhocSigned</key>
 	<true/>
 	<key>CrAppModeShortcutID</key>
-	<string>gebejlfcapfmdmpganmfklamphjmlkgi</string>
+	<string>mjoklplbddabcmpepnokjaffbmgbkkgg</string>
 	<key>CrAppModeShortcutName</key>
-	<string>Tailscale</string>
+	<string>GitHub</string>
 	<key>CrAppModeShortcutURL</key>
-	<string>https://login.tailscale.com/admin</string>
+	<string>https://github.com/</string>
 	<key>CrAppModeUserDataDir</key>
-	<string>/Users/chris/Library/Application Support/Google/Chrome/-/Web Applications/_crx_gebejlfcapfmdmpganmfklamphjmlkgi</string>
+	<string>/Users/chris/Library/Application Support/Google/Chrome/-/Web Applications/_crx_mjoklplbddabcmpepnokjaffbmgbkkgg</string>
 	<key>CrBundleIdentifier</key>
 	<string>com.google.Chrome</string>
 	<key>CrBundleVersion</key>
-	<string>157.0.8103.79</string>
+	<string>159.0.8154.59</string>
 	<key>DTCompiler</key>
 	<string>com.apple.compilers.llvm.clang.1_0</string>
 	<key>DTSDKBuild</key>
