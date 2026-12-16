@@ -19,14 +19,14 @@ Object.defineProperties(
   },
   {
     sublayers: {
-      get: function() {
+      get: function () {
         const flags = Object.keys(this).map(key => key.flag)
 
         return Object.entries(
           this as {
             [key_code in KeyCode]?: HyperKeySublayer | LayerCommand;
           },
-        ).map(([ key, layer ]) => {
+        ).map(([key, layer]) => {
           return 'to' in layer
             ? {
                 description: `Hyper Key + ${key}`,
@@ -41,7 +41,7 @@ Object.defineProperties(
                   from: {
                     key_code: key,
                     modifiers: {
-                      mandatory: [ 'command', 'control', 'option', 'shift' ],
+                      mandatory: ['command', 'control', 'option', 'shift'],
                     },
                   },
                 }],
@@ -61,7 +61,7 @@ Object.defineProperties(
                   from: {
                     key_code: key,
                     modifiers: {
-                      mandatory: [ 'command', 'control', 'option', 'shift' ],
+                      mandatory: ['command', 'control', 'option', 'shift'],
                     },
                   },
                   to: [
@@ -97,7 +97,7 @@ Object.defineProperties(
                     from: {
                       key_code: command_key,
                       modifiers: {
-                        mandatory: [ 'command', 'control', 'option', 'shift' ],
+                        mandatory: ['command', 'control', 'option', 'shift'],
                       },
                     },
                   }),
