@@ -48,60 +48,62 @@ Object.defineProperties(
               }
             : {
                 description: `Hyper Key sublayer "${key}"`,
-                manipulators: [{
-                  description: `Toggle Hyper sublayer ${key}`,
-                  type: 'basic',
-                  conditions: flags
-                    .filter(flag => flag !== key.flag)
-                    .map(flag => ({
-                      type: 'variable_if',
-                      name: flag,
-                      value: 0,
-                    })),
-                  from: {
-                    key_code: key,
-                    modifiers: {
-                      mandatory: ['command', 'control', 'option', 'shift'],
-                    },
-                  },
-                  to: [
-                    {
-                      set_variable: {
-                        name: key.flag,
-                        value: 1,
-                      },
-                    },
-                  ],
-                  to_after_key_up: [
-                    {
-                      set_variable: {
-                        name: key.flag,
-                        value: 0,
-                      },
-                    },
-                  ],
-                },
-                // Define the individual commands that are meant to trigger in the sublayer
-                ...(Object.keys(layer) as (keyof typeof layer)[]).map(
-                  (command_key): Manipulator => ({
-                    ...(layer[command_key] as Record<string, unknown>),
+                manipulators: [
+                  {
+                    description: `Toggle Hyper sublayer ${key}`,
                     type: 'basic',
-                    // Only trigger this command if the flag is 1 (i.e., if Hyper + sublayer is held)
-                    conditions: [
-                      {
+                    conditions: flags
+                      .filter(flag => flag !== key.flag)
+                      .map(flag => ({
                         type: 'variable_if',
-                        name: key.flag,
-                        value: 1,
-                      },
-                    ],
+                        name: flag,
+                        value: 0,
+                      })),
                     from: {
-                      key_code: command_key,
+                      key_code: key,
                       modifiers: {
                         mandatory: ['command', 'control', 'option', 'shift'],
                       },
                     },
-                  }),
-                ) ],
+                    to: [
+                      {
+                        set_variable: {
+                          name: key.flag,
+                          value: 1,
+                        },
+                      },
+                    ],
+                    to_after_key_up: [
+                      {
+                        set_variable: {
+                          name: key.flag,
+                          value: 0,
+                        },
+                      },
+                    ],
+                  },
+                  // Define the individual commands that are meant to trigger in the sublayer
+                  ...(Object.keys(layer) as (keyof typeof layer)[]).map(
+                    (command_key): Manipulator => ({
+                      ...(layer[command_key] as Record<string, unknown>),
+                      type: 'basic',
+                      // Only trigger this command if the flag is 1 (i.e., if Hyper + sublayer is held)
+                      conditions: [
+                        {
+                          type: 'variable_if',
+                          name: key.flag,
+                          value: 1,
+                        },
+                      ],
+                      from: {
+                        key_code: command_key,
+                        modifiers: {
+                          mandatory: ['command', 'control', 'option', 'shift'],
+                        },
+                      },
+                    }),
+                  ),
+                ],
               }
         })
       },
