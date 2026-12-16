@@ -10,7 +10,7 @@ importers:
     dependencies:
       '@cloudflare/workers-types':
         specifier: latest
-        version: 5.20261208.1
+        version: 5.20261211.1
       '@pulumi/cloudflare':
         specifier: latest
         version: 6.25.0(typescript@6.0.3)
@@ -22,7 +22,7 @@ importers:
         version: 10.6.0(typescript@6.0.3)
       '@pulumi/kubernetes':
         specifier: latest
-        version: 4.35.1(typescript@6.0.3)
+        version: 4.35.2(typescript@6.0.3)
       '@pulumi/kubernetes-ingress-nginx':
         specifier: latest
         version: 0.2.0(typescript@6.0.3)
@@ -68,8 +68,8 @@ importers:
 
 packages:
 
-  '@cloudflare/workers-types@5.20261208.1':
-    resolution: {integrity: sha512-ydbxtJZ76JPAYAOsziih9KRqm3V+e7/qdKwPu7hl3yaEbINqwM+QzdzT9Y1o5hhEgUEZANtF2BjCYrFJCZt38w==}
+  '@cloudflare/workers-types@5.20261211.1':
+    resolution: {integrity: sha512-YRLqA8XVBT78i2GjU6A0Tl+crHfwMegzNRkszSapYAXMQx54xREyFUQ6dmMAqn+KYgOHoCX5nRa1JO8VbLbp7A==}
 
   '@esbuild/aix-ppc64@0.28.2':
     resolution: {integrity: sha512-XExcO+dvLKvVtNTibSTBej1NCAbaGhWn9Ww1ZPx80qsahhPFe/8jgWP0IchNe0F3HwkU7n8ejhH8bjonqht8mQ==}
@@ -405,8 +405,8 @@ packages:
   '@pulumi/kubernetes-ingress-nginx@0.2.0':
     resolution: {integrity: sha512-eUwNCIciuPVpjvL6t9fej33QJkmqWzNtR783Bn8yUBiFdV4TmFMrqBiKy9UTo1EzJC8mxWUThOHJvaqRc+2rKA==}
 
-  '@pulumi/kubernetes@4.35.1':
-    resolution: {integrity: sha512-OZvWfWf5IOlyk86+ylRDcs3kM0hsUMor+bbRX8ZFAg1skerN2R/S7Xfm4KuE/a32XLlxXhGP2QcQBGhkrV07AA==}
+  '@pulumi/kubernetes@4.35.2':
+    resolution: {integrity: sha512-yeyzQWCkCMorkO+seHvI/T3LMvNcOCmuVg+qVB1/szbQvO2BJ0KxUbAk7gtvGHomG5dAK5yqRGZjvWjHGBuOhg==}
 
   '@pulumi/pulumi@3.280.0':
     resolution: {integrity: sha512-pbY/etNqDail4iyjhPZKQ/M+VWtnmVEugPbHHgik48OPk0wBo1TDe2H7DilykYfKsMvCd2l02s29xWu7/Bnrcw==}
@@ -456,8 +456,8 @@ packages:
   '@types/mime@1.3.5':
     resolution: {integrity: sha512-/pyBZWSLD2n0dcHE3hq8s8ZvcETHtEuF+3E7XVt0Ig2nvsVQXdghHVcEkIWjy9A0wKfTn97a/PSDYohKIlnP/w==}
 
-  '@types/node@26.6.11':
-    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
+  '@types/node@26.6.12':
+    resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
 
   '@types/qs@6.15.1':
     resolution: {integrity: sha512-GZHUBZR9hckSUhrxmp1nG6NwdpM9fCunJwyThLW1X3AyHgd9IlHb6VANpQQqDr2o/qQp6McZ3y/IA2rVzKzSbw==}
@@ -529,8 +529,8 @@ packages:
   emoji-regex@8.0.0:
     resolution: {integrity: sha512-MSjYzcWNOA0ewAHpz0MxpYFvwg6yjy1NG3xteoqz644VCo/RPgnr1/GGt+ic3iJTzQ8Eu3TdM14SawnVUmGE6A==}
 
-  es-module-lexer@3.0.5:
-    resolution: {integrity: sha512-RNq2lKJw53c7z9QRHeiKeA6Ez0oikOqiBGdmxQhKDxEiOX1g5QJR4IoFVwicn8uCZcRWNrXC3NZaJihgK7aEbg==}
+  es-module-lexer@3.0.6:
+    resolution: {integrity: sha512-dxejjGGOnn4W1HOwgTTXHJS6aFcjtxe78wgC5RqzukY/OtlU7xkXmWN0EwNfYvMO1obVaWVrghLsyqm8ego/qw==}
 
   esbuild@0.28.2:
     resolution: {integrity: sha512-HKVLS8dvII+xoKW9kmqxbRKrnWEXfJJr/FZhhJmiqIB0e053QNYFqOBouTMO/k5sID4MvCiUCvv8b9M4h32wIA==}
@@ -575,8 +575,8 @@ packages:
     resolution: {integrity: sha512-B4FFZ6q/T2jhhksgkbEW3HBvWIfDW85snkQgawt07S7J5QXTk6BkNV+0yAeZrM5QpMAdYlocGoljn0sJ/WQkFw==}
     engines: {node: '>=10.17.0'}
 
-  import-in-the-middle@3.7.1:
-    resolution: {integrity: sha512-Bxnb2pIpS1C2PdtpQH6rar03EPLcOWUSb1xH+3MLKcEBwe/OiKide3RzMYbTAiasYjzJriehz5rdPZ5KFJSN6w==}
+  import-in-the-middle@3.7.2:
+    resolution: {integrity: sha512-tBo4Mp1GpNam7jDZqMTKPW0ahC5EtlitIRU5O6Bfbk+GXC7ac6cwlQu2j/f7cevrXEisZQ+VlPMsDtvVJd4xoQ==}
     engines: {node: '>=18'}
 
   ini@2.0.0:
@@ -623,8 +623,8 @@ packages:
   lru-cache@10.4.3:
     resolution: {integrity: sha512-JNAzZcXrCt42VGLuYz0zfAzDfAvJWW6AfYlDBQyDV5DClI2m5sAmK+OIO7s59XfsRsWHp02jAJrRadPRGTt6SQ==}
 
-  lru-cache@11.5.4:
-    resolution: {integrity: sha512-B8nJCTi8JuSaDBg0tBdnImV6j5O2CXaqKfdj24ZTCFbyivN8KZ2Z+RL3aHjwJAfLutD9cNnObG4SIgW4gMufiw==}
+  lru-cache@11.6.0:
+    resolution: {integrity: sha512-YkzBl7mf6lJnQyG73hQg/cP4ScPVne3glI5MWlBRdHawpugolNHSQE6hQQ98JhSLldiMpC0JC38DUgZsKqXrDQ==}
     engines: {node: 20 || >=22}
 
   merge-stream@2.0.0:
@@ -634,8 +634,8 @@ packages:
     resolution: {integrity: sha512-OqbOk5oEQeAZ8WXWydlu9HJjz9WVdEIvamMCcXmuqUYjTknH/sqsWvhQ3vgwKFRR1HpjvNBKQ37nbJgYzGqGcg==}
     engines: {node: '>=6'}
 
-  minimatch@11.0.12:
-    resolution: {integrity: sha512-dGyog28vhmnAFXZovYZ1g2HRZoWBXiVSkNSttBGkPU/1u33JN7ZX/iY+xsXbrDcTkkFfeG9kLrJ89IuHZvoxRg==}
+  minimatch@11.0.13:
+    resolution: {integrity: sha512-TWcAlkmh2ownNpGJH476QHAIPg4OOf/tp1RsGS6xsvdc9xmrhRvImOZamqTrcW6z22e/DAuMnGwGPS0loIE88w==}
     engines: {node: 20 || >=22}
 
   minimist@1.2.8:
@@ -785,7 +785,7 @@ packages:
 
 snapshots:
 
-  '@cloudflare/workers-types@5.20261208.1': {}
+  '@cloudflare/workers-types@5.20261211.1': {}
 
   '@esbuild/aix-ppc64@0.28.2':
     optional: true
@@ -932,7 +932,7 @@ snapshots:
     dependencies:
       '@opentelemetry/api': 1.9.1
       '@opentelemetry/api-logs': 0.220.0
-      import-in-the-middle: 3.7.1
+      import-in-the-middle: 3.7.2
       require-in-the-middle: 8.0.1
     transitivePeerDependencies:
       - supports-color
@@ -1065,14 +1065,14 @@ snapshots:
 
   '@pulumi/kubernetes-ingress-nginx@0.2.0(typescript@6.0.3)':
     dependencies:
-      '@pulumi/kubernetes': 4.35.1(typescript@6.0.3)
+      '@pulumi/kubernetes': 4.35.2(typescript@6.0.3)
       '@pulumi/pulumi': 3.280.0(typescript@6.0.3)
     transitivePeerDependencies:
       - supports-color
       - ts-node
       - typescript
 
-  '@pulumi/kubernetes@4.35.1(typescript@6.0.3)':
+  '@pulumi/kubernetes@4.35.2(typescript@6.0.3)':
     dependencies:
       '@pulumi/pulumi': 3.280.0(typescript@6.0.3)
       glob: 14.0.9
@@ -1156,15 +1156,15 @@ snapshots:
   '@types/body-parser@2.2.0':
     dependencies:
       '@types/connect': 3.4.38
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
 
   '@types/connect@3.4.38':
     dependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
 
   '@types/express-serve-static-core@4.19.9':
     dependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       '@types/qs': 6.15.1
       '@types/range-parser': 1.2.7
       '@types/send': 1.2.1
@@ -1182,7 +1182,7 @@ snapshots:
 
   '@types/mime@1.3.5': {}
 
-  '@types/node@26.6.11':
+  '@types/node@26.6.12':
     dependencies:
       undici-types: 8.9.0
 
@@ -1195,16 +1195,16 @@ snapshots:
   '@types/send@0.17.6':
     dependencies:
       '@types/mime': 1.3.5
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
 
   '@types/send@1.2.1':
     dependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
 
   '@types/serve-static@1.15.10':
     dependencies:
       '@types/http-errors': 2.0.5
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       '@types/send': 0.17.6
 
   ansi-regex@5.0.1: {}
@@ -1249,7 +1249,7 @@ snapshots:
 
   emoji-regex@8.0.0: {}
 
-  es-module-lexer@3.0.5: {}
+  es-module-lexer@3.0.6: {}
 
   esbuild@0.28.2:
     optionalDependencies:
@@ -1302,7 +1302,7 @@ snapshots:
 
   glob@14.0.9:
     dependencies:
-      minimatch: 11.0.12
+      minimatch: 11.0.13
       minipass: 7.1.3
       path-scurry: 3.0.3
 
@@ -1316,10 +1316,10 @@ snapshots:
 
   human-signals@2.1.0: {}
 
-  import-in-the-middle@3.7.1:
+  import-in-the-middle@3.7.2:
     dependencies:
       cjs-module-lexer: 2.3.0
-      es-module-lexer: 3.0.5
+      es-module-lexer: 3.0.6
       module-details-from-path: 1.0.4
 
   ini@2.0.0: {}
@@ -1355,13 +1355,13 @@ snapshots:
 
   lru-cache@10.4.3: {}
 
-  lru-cache@11.5.4: {}
+  lru-cache@11.6.0: {}
 
   merge-stream@2.0.0: {}
 
   mimic-fn@2.1.0: {}
 
-  minimatch@11.0.12:
+  minimatch@11.0.13:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.0
       brace-expansion: 5.1.4
@@ -1392,7 +1392,7 @@ snapshots:
 
   path-scurry@3.0.3:
     dependencies:
-      lru-cache: 11.5.4
+      lru-cache: 11.6.0
       minipass: 7.1.3
 
   protobufjs@7.6.6:
@@ -1406,7 +1406,7 @@ snapshots:
       '@protobufjs/path': 1.1.2
       '@protobufjs/pool': 1.1.0
       '@protobufjs/utf8': 1.1.2
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       long: 5.3.2
 
   require-directory@2.1.1: {}

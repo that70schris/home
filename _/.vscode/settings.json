@@ -1,5 +1,6 @@
 {
   "workbench.colorCustomizations": {
-    "activityBar.background": "#0f0"
+    "statusBar.background": "#0f0",
+    "statusBar.foreground": "#000"
   }
 }
