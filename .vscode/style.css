@@ -31,9 +31,13 @@
 }
 
 .tab {
-  --tab-border-top-color: transparent !important;
+  min-width: 0 !important;
   padding: 0 15px !important;
   width: auto !important;
+
+  .tab-border-top-container {
+    display: none !important;
+  }
 
   &.dirty a {
     color: orange !important;
