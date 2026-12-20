@@ -11,14 +11,14 @@ import { _TwingateResource } from '../models/twingate/resource'
 
 export class Talos {
   kubeVersion = 'v1.37.1'
-  talosVersion = 'v1.14.7'
+  talosVersion = 'v1.14.8'
 
   constructor(
     public name: string,
     public host: string = `${name}.home.lab`,
   ) {
+    this.schematic
     this.bootstrap
-    this.upgrade
     this.secrets.clientConfiguration.apply((config) => {
       try {
         const path = './.talos/config'
@@ -30,7 +30,7 @@ export class Talos {
             crt: config.clientCertificate,
             key: config.clientKey,
             endpoints: [
-              this.endpoint,
+              this.host,
             ],
           },
         )
@@ -59,6 +59,34 @@ export class Talos {
   }
 
   @once
+  get schematic() {
+    return new talos.imagefactory.Schematic(this.name, {
+      schematic: yaml.stringify({
+        overlay: {
+          image: 'siderolabs/sbc-raspberrypi',
+          name: 'rpi_5',
+        },
+        customization: {
+          extraKernelArgs: [
+            'talos.dashboard.disabled=1',
+          ],
+          systemExtensions: {
+            officialExtensions: [
+              'siderolabs/iscsi-tools',
+              'siderolabs/util-linux-tools',
+            ],
+          },
+        },
+      }),
+    })
+  }
+
+  @once
+  get installer() {
+    return interpolate`factory.talos.dev/installer/${this.schematic.id}:${this.talosVersion}`
+  }
+
+  @once
   get secrets() {
     return new talos.machine.Secrets(this.name, {
       talosVersion: this.talosVersion,
@@ -66,14 +94,9 @@ export class Talos {
   }
 
   @once
-  get endpoint() {
-    return `${this.host}`
-  }
-
-  @once
   get config() {
     return talos.machine.getConfigurationOutput({
-      clusterEndpoint: `https://${this.endpoint}:6443`,
+      clusterEndpoint: `https://${this.host}:6443`,
       clusterName: this.name,
       machineType: 'controlplane',
       machineSecrets: this.secrets.machineSecrets,
@@ -95,24 +118,10 @@ export class Talos {
         clientConfiguration: this.secrets.clientConfiguration,
         machineConfigurationInput: this.config.machineConfiguration,
         node: this.host,
-        timeouts: {
-          create: '10s',
-          update: '10s',
-          delete: '10s',
-        },
         configPatches: [
           {
             cluster: {
               allowSchedulingOnControlPlanes: true,
-              apiServer: {
-                auditPolicy: {
-                  apiVersion: 'audit.k8s.io/v1',
-                  kind: 'Policy',
-                  rules: [{
-                    level: 'None',
-                  }],
-                },
-              },
             },
             machine: {
               certSANs: [
@@ -125,7 +134,7 @@ export class Talos {
               },
               install: {
                 disk: disk?.devPath,
-                wipe: false,
+                wipe: true,
               },
             },
           },
@@ -141,9 +150,15 @@ export class Talos {
               },
             },
           },
+
         ].map((asdf) => {
           return JSON.stringify(asdf)
         }),
+        timeouts: {
+          create: '10s',
+          update: '10s',
+          delete: '10s',
+        },
       }, {
         dependsOn: [
           this.secrets,
@@ -166,24 +181,6 @@ export class Talos {
         this.apply,
       ],
     })
-  }
-
-  @once
-  get schematic() {
-    return new talos.imagefactory.Schematic(this.name, {
-      schematic: yaml.stringify({
-        customization: {
-          extraKernelArgs: [
-            'talos.dashboard.disabled=1',
-          ],
-        },
-      }),
-    })
-  }
-
-  @once
-  get installer() {
-    return interpolate`factory.talos.dev/installer/${this.schematic.id}:${this.talosVersion}`
   }
 
   @once

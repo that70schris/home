@@ -6,15 +6,13 @@ import { _CustomResource, _Kube } from '.'
 import { twingate } from '../../../home.lab'
 import { once } from '../../decorators'
 import { _Record } from '../cloudflare'
-import { Talos } from '../Talos'
 import { Twingate } from '../twingate'
 import { _TwingateResource } from '../twingate/resource'
 
 export interface ClusterArgs {
   domain?: string
-  talos: Talos
-  host: string
-  ip: string
+  host?: string
+  ip?: string
   kubes: _Kube[]
 }
 
