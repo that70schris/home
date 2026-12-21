@@ -50,6 +50,8 @@ brew "python@3.14"
 brew "ruby"
 # Safe, concurrent, practical language
 brew "rust"
+# Cross-shell prompt for astronauts
+brew "starship"
 # Easiest, most secure way to use WireGuard and 2FA
 brew "tailscale"
 # CLI for out-of-band management of Kubernetes nodes created by Talos
@@ -132,6 +134,8 @@ cask "qflipper"
 cask "raspberry-pi-imager"
 # Control your tools with a few keystrokes
 cask "raycast"
+# Client for AI coding agents
+cask "raycast-agents"
 # Create desktop apps by chatting with AI
 cask "raycast-glaze"
 # Team communication and collaboration software
@@ -207,4 +211,3 @@ vscode "vadimcn.vscode-lldb"
 vscode "vscode-icons-team.vscode-icons"
 vscode "vscodevim.vim"
 vscode "wangwindow.quick-open-in-new-window"
-cargo "starship"
