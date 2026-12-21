@@ -82,7 +82,7 @@ export class Talos {
   }
 
   @once
-  get installer() {
+  get image() {
     return interpolate`factory.talos.dev/installer/${this.schematic.id}:${this.talosVersion}`
   }
 
@@ -134,6 +134,7 @@ export class Talos {
               },
               install: {
                 disk: disk?.devPath,
+                image: this.image,
                 wipe: true,
               },
             },
@@ -186,9 +187,9 @@ export class Talos {
   @once
   get upgrade() {
     return new local.Command(`${this.name}-upgrade`, {
-      create: interpolate`talosctl -n ${this.host} upgrade --image ${this.installer} --wait`,
+      create: interpolate`talosctl -n ${this.host} upgrade --image ${this.image} --wait`,
       triggers: [
-        this.installer,
+        this.image,
       ],
     }, {
       dependsOn: [
