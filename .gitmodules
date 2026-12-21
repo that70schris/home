@@ -26,6 +26,3 @@
 	path = .config/zsh/ohmy
 	url = git@github.com:ohmyzsh/ohmyzsh
 
-[submodule "starship"]
-	path = starship
-	url = git@github.com:mkw/starship
