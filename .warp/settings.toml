@@ -197,7 +197,7 @@ top = { height = 30, width = 100 }
 [code]
 
 [code.editor]
-show_code_review_button = true
+show_code_review_button = false
 open_file_editor = { external_editor = "vs_code" }
 open_code_panels_file_editor = { external_editor = "vs_code" }
 
