@@ -1,5 +1,3 @@
-import { local } from '@pulumi/command'
-import { interpolate } from '@pulumi/pulumi'
 import * as talos from '@pulumiverse/talos'
 import { readFileSync, writeFileSync } from 'fs'
 import { merge } from 'lodash'
@@ -11,7 +9,7 @@ import { _TwingateResource } from '../models/twingate/resource'
 
 export class Talos {
   kubeVersion = 'v1.37.1'
-  talosVersion = 'v1.14.8'
+  talosVersion = 'v1.14.7'
 
   constructor(
     public name: string,
@@ -82,11 +80,6 @@ export class Talos {
   }
 
   @once
-  get image() {
-    return interpolate`factory.talos.dev/installer/${this.schematic.id}:${this.talosVersion}`
-  }
-
-  @once
   get secrets() {
     return new talos.machine.Secrets(this.name, {
       talosVersion: this.talosVersion,
@@ -132,11 +125,6 @@ export class Talos {
                   enabled: true,
                 },
               },
-              install: {
-                disk: disk?.devPath,
-                image: this.image,
-                wipe: true,
-              },
             },
           },
           {
@@ -180,20 +168,6 @@ export class Talos {
     }, {
       dependsOn: [
         this.apply,
-      ],
-    })
-  }
-
-  @once
-  get upgrade() {
-    return new local.Command(`${this.name}-upgrade`, {
-      create: interpolate`talosctl -n ${this.host} upgrade --image ${this.image} --wait`,
-      triggers: [
-        this.image,
-      ],
-    }, {
-      dependsOn: [
-        this.bootstrap,
       ],
     })
   }
