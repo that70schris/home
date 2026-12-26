@@ -10,7 +10,7 @@ importers:
     dependencies:
       '@cloudflare/workers-types':
         specifier: latest
-        version: 5.20261217.1
+        version: 5.20261223.1
       '@pulumi/cloudflare':
         specifier: latest
         version: 6.25.0(typescript@6.0.3)
@@ -34,7 +34,7 @@ importers:
         version: 2.3.3(typescript@6.0.3)
       '@pulumi/tailscale':
         specifier: latest
-        version: 0.30.0(typescript@6.0.3)
+        version: 0.30.1(typescript@6.0.3)
       '@pulumiverse/talos':
         specifier: latest
         version: 0.8.1(typescript@6.0.3)
@@ -68,8 +68,8 @@ importers:
 
 packages:
 
-  '@cloudflare/workers-types@5.20261217.1':
-    resolution: {integrity: sha512-0Mav2trcrOoKasQhMZ23WjvmwMMRGfM2obbKsn24dWEq6i/75pZHy/4qNLkqrPQZjNG1N02o3zZokwbw74Zdqg==}
+  '@cloudflare/workers-types@5.20261223.1':
+    resolution: {integrity: sha512-PEjuRkN/BvRDV2Wi56s2LQLjmQplNfApEa9eA27NLV+Nk5NGjSpoharpasnc16Dxs7TesTsu+fsN3FOqXdGiHA==}
 
   '@esbuild/aix-ppc64@0.28.2':
     resolution: {integrity: sha512-XExcO+dvLKvVtNTibSTBej1NCAbaGhWn9Ww1ZPx80qsahhPFe/8jgWP0IchNe0F3HwkU7n8ejhH8bjonqht8mQ==}
@@ -236,8 +236,8 @@ packages:
     engines: {node: '>=6'}
     hasBin: true
 
-  '@isaacs/nonrecursive-glob-match@1.1.10':
-    resolution: {integrity: sha512-pQMvZGBgtTvvolXXMI9LP5wlvBWgSXYV9tsjn46E7oh6+LSm+xKCLwBEGblk6XUlyjcbKd1m4khoIwaiMCXs+w==}
+  '@isaacs/nonrecursive-glob-match@1.1.13':
+    resolution: {integrity: sha512-ap2HdFYRGVOtvlEWco4U6rroKG8eFIjVCZPggbCBzctGQ/b/U6AFpfYiQazEkpo7aHxf6e7rJjjuRttbcgCylQ==}
 
   '@js-sdsl/ordered-map@4.4.2':
     resolution: {integrity: sha512-iUKgm52T8HOE/makSxjqoWhe95ZJA1/G1sYsGev2JDKUSS14KAgg1LHb+Ba+IPow0xflbnSkOsZcO08C7w1gYw==}
@@ -423,8 +423,8 @@ packages:
   '@pulumi/std@2.3.3':
     resolution: {integrity: sha512-j8lxw2O8ncM43V48m/PHzvnKJAvP8s7N3L9h41JSgdsfF3WIKQGUSX3RvytuCN7o4alvWflWS7OWehky2DvwkQ==}
 
-  '@pulumi/tailscale@0.30.0':
-    resolution: {integrity: sha512-CGEZm3ro1h31S7hFNqSN3ovmmV3Q+WqxkAe1YktqegzD0fH8/sRSnElGvj1HYuLCEsynqRgwZq4lCdX48ev0pg==}
+  '@pulumi/tailscale@0.30.1':
+    resolution: {integrity: sha512-BYuNsyASbPrNBYnwDUtFEWFubBfBfY/MCfj0k3PCby3Ks6fp93tuct/4Vpvej9QoM4zeYgkQLJagq3RcOmW/4g==}
 
   '@pulumiverse/talos@0.8.1':
     resolution: {integrity: sha512-GTiqBuWRvunu70uTwmx9mL99B2Yc+I96XMm4bwTP2gE+M/0e8eICcwo3Hs/3LN/vhGgkGWZNFInUSwZlgZFgeg==}
@@ -634,8 +634,8 @@ packages:
     resolution: {integrity: sha512-OqbOk5oEQeAZ8WXWydlu9HJjz9WVdEIvamMCcXmuqUYjTknH/sqsWvhQ3vgwKFRR1HpjvNBKQ37nbJgYzGqGcg==}
     engines: {node: '>=6'}
 
-  minimatch@11.0.22:
-    resolution: {integrity: sha512-1/hfIjxy9W/DwrhEJSixQiEok82IMlLFK8Wsov3AkQrDz4nYD2jkRhSApxw0enJAodDGUf6Z14aS0IFj5f9SxA==}
+  minimatch@11.0.23:
+    resolution: {integrity: sha512-WHiydKyU5ZyO/Oyu3Cvgzx/P6Gxh8B7Gef9f+AprkOKVyFkCFuxPxvf1zCG1RUiQ1XkKINqazRCtpQSWgAm4Hw==}
     engines: {node: 20 || >=22}
 
   minimist@1.2.8:
@@ -785,7 +785,7 @@ packages:
 
 snapshots:
 
-  '@cloudflare/workers-types@5.20261217.1': {}
+  '@cloudflare/workers-types@5.20261223.1': {}
 
   '@esbuild/aix-ppc64@0.28.2':
     optional: true
@@ -877,7 +877,7 @@ snapshots:
       protobufjs: 7.6.6
       yargs: 17.7.3
 
-  '@isaacs/nonrecursive-glob-match@1.1.10': {}
+  '@isaacs/nonrecursive-glob-match@1.1.13': {}
 
   '@js-sdsl/ordered-map@4.4.2': {}
 
@@ -1121,7 +1121,7 @@ snapshots:
       - ts-node
       - typescript
 
-  '@pulumi/tailscale@0.30.0(typescript@6.0.3)':
+  '@pulumi/tailscale@0.30.1(typescript@6.0.3)':
     dependencies:
       '@pulumi/pulumi': 3.283.0(typescript@6.0.3)
     transitivePeerDependencies:
@@ -1302,7 +1302,7 @@ snapshots:
 
   glob@14.0.9:
     dependencies:
-      minimatch: 11.0.22
+      minimatch: 11.0.23
       minipass: 7.1.3
       path-scurry: 3.0.3
 
@@ -1361,9 +1361,9 @@ snapshots:
 
   mimic-fn@2.1.0: {}
 
-  minimatch@11.0.22:
+  minimatch@11.0.23:
     dependencies:
-      '@isaacs/nonrecursive-glob-match': 1.1.10
+      '@isaacs/nonrecursive-glob-match': 1.1.13
       brace-expansion: 5.1.6
 
   minimist@1.2.8: {}
