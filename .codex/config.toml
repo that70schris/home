@@ -64,8 +64,8 @@ BROWSER_USE_TINYSKY_ENABLED = "1"
 NODE_REPL_INSTRUCTIONS_USE_CASE_BROWSER = ""
 NODE_REPL_INSTRUCTIONS_USE_CASE_CHROME = ""
 BROWSER_USE_CODEX_APP_BUILD_FLAVOR = "prod"
-BROWSER_USE_CODEX_APP_VERSION = "26.1212.32238"
-NODE_REPL_TRUSTED_SERVICES = '{"browser":"/Users/chris/.codex/plugins/cache/openai-bundled/browser/26.1212.32238/scripts/browser-service.mjs"}'
+BROWSER_USE_CODEX_APP_VERSION = "26.1218.102019"
+NODE_REPL_TRUSTED_SERVICES = '{"browser":"/Users/chris/.codex/plugins/cache/openai-bundled/browser/26.1218.102019/scripts/browser-service.mjs"}'
 CODEX_CLI_PATH = "/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
 NODE_REPL_LAZY_TRUSTED_WORKER = "0"
 
@@ -83,6 +83,7 @@ enabled-reasoning-efforts = [
   'max'
 ]
 migratedFollowUpQueueToSteer = true
+accessibilityHighContrast = "system"
 
 [desktop.appearanceLightChromeTheme]
 accent = '#339cff'
